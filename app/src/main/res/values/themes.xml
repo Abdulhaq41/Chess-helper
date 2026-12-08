@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ChessAssistant" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#101114</item>
+        <item name="android:colorAccent">#22C55E</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

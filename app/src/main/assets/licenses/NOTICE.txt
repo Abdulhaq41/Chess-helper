@@ -1,0 +1,15 @@
+Chess Assistant is distributed under GPL-3.0.
+Source: https://github.com/Abdulhaq41/Chess-helper
+
+Stockfish 17.1: GPL-3.0-or-later, copyright the Stockfish developers.
+The unmodified release source archive, license, and NNUE networks are included under assets/stockfish/.
+The corresponding source bundle accompanying the APK includes scripts/build-stockfish.sh.
+Upstream: https://github.com/official-stockfish/Stockfish/tree/sf_17.1
+
+Cburnett chess pieces by Colin M. L. Burnett, GPL-2.0-or-later.
+Source SVGs are in artwork/ in the corresponding source bundle.
+The images in the app are PNG conversions of the SVGs distributed by Lichess.
+Upstream: https://github.com/lichess-org/lila/tree/master/public/piece/cburnett
+
+OpenCV, AndroidX, Jetpack Compose and Kotlin libraries: Apache-2.0.
+See the accompanying Apache-2.0 and OpenCV license files.
