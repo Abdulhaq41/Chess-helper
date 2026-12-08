@@ -1,0 +1,25 @@
+name: Publish verified Android APK
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release-assets-v1.0.0
+          persist-credentials: false
+      - name: Verify and publish APK and corresponding source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cat ChessAssistant-1.0.0-debug.apk.part-* > ChessAssistant-1.0.0-debug.apk
+          sha256sum --check SHA256SUMS
+          test "$(gh release view v1.0.0 --json isDraft --jq .isDraft)" = true
+          gh release upload v1.0.0 ChessAssistant-1.0.0-debug.apk ChessAssistant-1.0.0-source.tar.gz
+          gh release edit v1.0.0 --draft=false
